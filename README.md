@@ -24,7 +24,7 @@ python -m unittest -v
 |---|---|
 | Yön tuşları ya da W A S D | Kareleri kaydırır |
 | Fareyle sürükleme | Sürüklenen yöne kaydırır |
-| Z ya da Ctrl+Z | Son hamleyi geri alır (en fazla 20 hamle) |
+| Z ya da Ctrl+Z | Son hamleyi geri alır (Başlangıçta 3 hakla başlarsın her 34 geçerli hamlede 1 ek geri alma hakkı kazanırsın) |
 | N | Yeni oyun |
 
 ## Kurallar
